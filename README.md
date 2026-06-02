@@ -1,16 +1,77 @@
 # Personal Vault
 
-A long-term, Git-managed Obsidian knowledge base for personal learning, projects, and debugging notes.
+A long-term, Git-managed Obsidian knowledge base for personal learning, projects, and debugging notes. Designed as a Second Brain for a software engineer — supporting AI engineering, system design, and software development knowledge accumulation over 3–10 years.
 
-## Structure
+## Vault Directory Map
 
 ```
-Personal Vault
-├── .obsidian/          # Obsidian config (tracked selectively)
-├── .gitignore          # Git exclusion rules
-├── README.md           # This file
-└── *.md / *.base       # Notes and Obsidian Bases views
+personal-vault
+├── 00-inbox/            # Capture everything first, organize later
+├── 01-projects/         # Active projects with Decisions.md and TODO.md
+├── 02-knowledge/        # Atomic notes — one concept per file
+│   ├── ai/              # ML, LLMs, AI engineering
+│   ├── backend/         # Server-side, APIs, concurrency
+│   ├── frontend/        # UI, rendering, state management
+│   ├── database/        # Storage engines, data modeling
+│   ├── devops/          # CI/CD, infra, observability
+│   ├── system-design/   # Architecture patterns, distributed systems
+│   ├── security/        # Auth, encryption, threat modeling
+│   ├── software-engineering/ # Practices, testing, team processes
+│   └── knowledge-map.md # MOC — living index with [[links]]
+├── 03-career/           # Resume, interview prep, leadership, architecture
+│   ├── resume/
+│   ├── interview/
+│   ├── leadership/
+│   └── architecture/
+├── 04-content/          # Writing output
+│   ├── drafts/          # Work in progress
+│   └── published/       # Finalized articles
+├── 05-daily/            # Daily learning and reflection logs
+├── 06-archive/          # Completed projects, deprecated notes
+├── templates/           # Note templates (Daily, Project, Decision, Debug, Concept)
+├── .obsidian/           # Obsidian config (tracked selectively)
+├── .gitignore           # Git exclusion rules
+├── scripts/             # Reusable vault-init.sh for Work Vault
+└── README.md            # This file
 ```
+
+## Usage Principles
+
+### 1. Inbox first
+
+Capture ideas in `00-inbox/` before thinking about where they belong. Perfection at capture time kills momentum. Organize later.
+
+### 2. Regular review
+
+Weekly: process Inbox notes into Knowledge or Projects. Monthly: review Knowledge Map for gaps and stale links. The vault stays useful only if you maintain it.
+
+### 3. Atomic notes
+
+**One file, one concept.** Never create "Redis大全.md" or "JavaScript大全.md". Instead:
+- `Redis缓存击穿.md`
+- `Redis持久化.md`
+- `EventLoop.md`
+- `Transformer.md`
+
+Atomic notes are linkable, searchable, and reusable across contexts.
+
+### 4. Bidirectional links
+
+Use `[[wikilinks]]` aggressively. Links are the real structure of your knowledge base — directories are just rough buckets. Every note should connect to at least one other note.
+
+### 5. Write your understanding, not others' words
+
+Never copy-paste articles. Read, understand, then write your version. If you can't explain it simply, you don't own it yet. The `我的理解` section in Concept Notes is the most valuable part.
+
+### 6. Debug and Decision notes are your highest-value assets
+
+When you solve a hard bug or make a significant architecture choice, record it thoroughly. Code changes, but reasoning decays. Six months later, you'll wonder "why did we do it this way?" — your Decisions.md answers that.
+
+### 7. Long-term maintenance over perfect structure
+
+The vault is a living system. Don't redesign the directory structure every quarter. Instead, keep adding notes, linking them, and reviewing the MOC. Structure emerges from links, not from folders.
+
+---
 
 ## Git Usage
 
