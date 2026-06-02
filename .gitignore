@@ -1,0 +1,76 @@
+# ===========================
+# Obsidian Vault .gitignore
+# Personal Vault / Work Vault
+# ===========================
+
+# --- Obsidian Workspace (device-specific, conflict-prone) ---
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# --- Obsidian Cache (regeneratable, noise) ---
+.obsidian/cache
+.obsidian/plugins/*/cache
+
+# --- Plugin compiled assets (large, regeneratable) ---
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/styles.css
+
+# --- Obsidian internal temp ---
+.obsidian/trash
+.trash/
+
+# --- OS junk ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Security: NEVER commit these ---
+.env
+.env.*
+*.pem
+*.key
+*.secret
+*.token
+credentials.json
+*.ssh
+id_rsa*
+id_ed25519*
+*.pubkey
+
+# --- Obsidian Sync conflict files ---
+*.sync-conflict-*
+
+# --- Obsidian Bases cache ---
+.obsidian/bases/
+
+# --- Large binary noise ---
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.flac
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+*.exe
+*.dll
+*.so
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Node (if scripts added later) ---
+node_modules/
+package-lock.json
